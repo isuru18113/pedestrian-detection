@@ -1,0 +1,454 @@
+{
+    "backgrounds": [
+        {
+            "file_path": "Backgrounds/clear/park/evening/piazza_martin_lutero_4k.hdr",
+            "background_id": "piazza_martin_lutero_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/piazza_martin_lutero"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/evening/venice_sunrise_4k.hdr",
+            "background_id": "venice_sunrise_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/venice_sunrise"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/morning/altanka_4k.hdr",
+            "background_id": "altanka_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/altanka"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/morning/buikslotermeerplein_4k.hdr",
+            "background_id": "buikslotermeerplein_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/buikslotermeerplein"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/morning/colosseum_4k.hdr",
+            "background_id": "colosseum_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/colosseum"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/night/blaubeuren_night_4k.hdr",
+            "background_id": "blaubeuren_night_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/blaubeuren_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/night/blue_lagoon_night_4k.hdr",
+            "background_id": "blue_lagoon_night_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/blue_lagoon_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/night/satara_night_4k.hdr",
+            "background_id": "satara_night_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/satara_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/park/night/solitude_night_4k.hdr",
+            "background_id": "solitude_night_4k",
+            "weather": "clear",
+            "location": "park",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/solitude_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/afternoon/piazza_san_marco_4k.hdr",
+            "background_id": "piazza_san_marco_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/piazza_san_marco"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/evening/rotes_rathaus_4k.hdr",
+            "background_id": "rotes_rathaus_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/rotes_rathaus"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/morning/canary_wharf_4k.hdr",
+            "background_id": "canary_wharf_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/canary_wharf"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/morning/palermo_square_4k.hdr",
+            "background_id": "palermo_square_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/palermo_square"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/morning/quattro_canti_4k.hdr",
+            "background_id": "quattro_canti_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/quattro_canti"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/night/shanghai_bund_4k.hdr",
+            "background_id": "shanghai_bund_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/shanghai_bund"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/night/st_peters_square_night_4k.hdr",
+            "background_id": "st_peters_square_night_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/st_peters_square_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/plaza/night/vignaioli_night_4k.hdr",
+            "background_id": "vignaioli_night_4k",
+            "weather": "clear",
+            "location": "plaza",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/vignaioli_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/afternoon/modern_evening_street_4k.hdr",
+            "background_id": "modern_evening_street_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/modern_evening_street"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/afternoon/urban_alley_01_4k.hdr",
+            "background_id": "urban_alley_01_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/urban_alley_01"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/evening/museum_of_history_4k.hdr",
+            "background_id": "museum_of_history_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/museum_of_history"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/evening/neuer_zollhof_4k.hdr",
+            "background_id": "neuer_zollhof_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/neuer_zollhof"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/evening/tiber_island_4k.hdr",
+            "background_id": "tiber_island_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/tiber_island"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/evening/venetian_crossroads_4k.hdr",
+            "background_id": "venetian_crossroads_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/venetian_crossroads"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/morning/birbeck_street_underpass_4k.hdr",
+            "background_id": "birbeck_street_underpass_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/birbeck_street_underpass"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/morning/docklands_01_4k.hdr",
+            "background_id": "docklands_01_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/docklands_01"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/morning/outdoor_umbrellas_4k.hdr",
+            "background_id": "outdoor_umbrellas_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/outdoor_umbrellas"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/morning/palermo_sidewalk_4k.hdr",
+            "background_id": "palermo_sidewalk_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/palermo_sidewalk"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/morning/red_wall_4k.hdr",
+            "background_id": "red_wall_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/red_wall"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/night/cobblestone_street_night_4k.hdr",
+            "background_id": "cobblestone_street_night_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/cobblestone_street_night"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/night/hansaplatz_4k.hdr",
+            "background_id": "hansaplatz_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/hansaplatz"
+        },
+        {
+            "file_path": "Backgrounds/clear/street/night/viale_giuseppe_garibaldi_4k.hdr",
+            "background_id": "viale_giuseppe_garibaldi_4k",
+            "weather": "clear",
+            "location": "street",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/viale_giuseppe_garibaldi"
+        },
+        {
+            "file_path": "Backgrounds/indoor/gymnasium/afternoon/dancing_hall_4k.hdr",
+            "background_id": "dancing_hall_4k",
+            "weather": "indoor",
+            "location": "gymnasium",
+            "time_of_day": "afternoon",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/dancing_hall"
+        },
+        {
+            "file_path": "Backgrounds/indoor/gymnasium/morning/crossfit_gym_4k.hdr",
+            "background_id": "crossfit_gym_4k",
+            "weather": "indoor",
+            "location": "gymnasium",
+            "time_of_day": "morning",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/crossfit_gym"
+        },
+        {
+            "file_path": "Backgrounds/indoor/gymnasium/morning/wrestling_gym_4k.hdr",
+            "background_id": "wrestling_gym_4k",
+            "weather": "indoor",
+            "location": "gymnasium",
+            "time_of_day": "morning",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/wrestling_gym"
+        },
+        {
+            "file_path": "Backgrounds/indoor/mall/afternoon/voortrekker_interior_4k.hdr",
+            "background_id": "voortrekker_interior_4k",
+            "weather": "indoor",
+            "location": "mall",
+            "time_of_day": "afternoon",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/voortrekker_interior"
+        },
+        {
+            "file_path": "Backgrounds/indoor/mall/morning/rostock_laage_airport_4k.hdr",
+            "background_id": "rostock_laage_airport_4k",
+            "weather": "indoor",
+            "location": "mall",
+            "time_of_day": "morning",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/rostock_laage_airport"
+        },
+        {
+            "file_path": "Backgrounds/indoor/mall/night/newman_cafeteria_4k.hdr",
+            "background_id": "newman_cafeteria_4k",
+            "weather": "indoor",
+            "location": "mall",
+            "time_of_day": "night",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/newman_cafeteria"
+        },
+        {
+            "file_path": "Backgrounds/indoor/mall/night/royal_esplanade_4k.hdr",
+            "background_id": "royal_esplanade_4k",
+            "weather": "indoor",
+            "location": "mall",
+            "time_of_day": "night",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/royal_esplanade"
+        },
+        {
+            "file_path": "Backgrounds/indoor/office/morning/empty_play_room_4k.hdr",
+            "background_id": "empty_play_room_4k",
+            "weather": "indoor",
+            "location": "office",
+            "time_of_day": "morning",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/empty_play_room"
+        },
+        {
+            "file_path": "Backgrounds/indoor/parking/morning/old_bus_depot_4k.hdr",
+            "background_id": "old_bus_depot_4k",
+            "weather": "indoor",
+            "location": "parking",
+            "time_of_day": "morning",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/old_bus_depot"
+        },
+        {
+            "file_path": "Backgrounds/indoor/parking/night/autoshop_01_4k.hdr",
+            "background_id": "autoshop_01_4k",
+            "weather": "indoor",
+            "location": "parking",
+            "time_of_day": "night",
+            "outdoor": false,
+            "source_link": "https://polyhaven.com/a/autoshop_01"
+        },
+        {
+            "file_path": "Backgrounds/overcast/park/afternoon/bethnal_green_entrance_4k.hdr",
+            "background_id": "bethnal_green_entrance_4k",
+            "weather": "overcast",
+            "location": "park",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/bethnal_green_entrance"
+        },
+        {
+            "file_path": "Backgrounds/overcast/park/afternoon/furry_clouds_4k.hdr",
+            "background_id": "furry_clouds_4k",
+            "weather": "overcast",
+            "location": "park",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/furry_clouds"
+        },
+        {
+            "file_path": "Backgrounds/overcast/plaza/afternoon/dresden_square_4k.hdr",
+            "background_id": "dresden_square_4k",
+            "weather": "overcast",
+            "location": "plaza",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/dresden_square"
+        },
+        {
+            "file_path": "Backgrounds/overcast/street/afternoon/overcast_industrial_courtyard_4k.hdr",
+            "background_id": "overcast_industrial_courtyard_4k",
+            "weather": "overcast",
+            "location": "street",
+            "time_of_day": "afternoon",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/overcast_industrial_courtyard"
+        },
+        {
+            "file_path": "Backgrounds/overcast/street/evening/evening_museum_courtyard_4k.hdr",
+            "background_id": "evening_museum_courtyard_4k",
+            "weather": "overcast",
+            "location": "street",
+            "time_of_day": "evening",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/evening_museum_courtyard"
+        },
+        {
+            "file_path": "Backgrounds/overcast/street/morning/urban_street_02_4k.hdr",
+            "background_id": "urban_street_02_4k",
+            "weather": "overcast",
+            "location": "street",
+            "time_of_day": "morning",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/urban_street_02"
+        },
+        {
+            "file_path": "Backgrounds/snow/plaza/night/winter_evening_4k.hdr",
+            "background_id": "winter_evening_4k",
+            "weather": "snow",
+            "location": "plaza",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/winter_evening"
+        },
+        {
+            "file_path": "Backgrounds/snow/street/night/blaubeuren_church_square_4k.hdr",
+            "background_id": "blaubeuren_church_square_4k",
+            "weather": "snow",
+            "location": "street",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/blaubeuren_church_square"
+        },
+        {
+            "file_path": "Backgrounds/snow/street/night/night_bridge_4k.hdr",
+            "background_id": "night_bridge_4k",
+            "weather": "snow",
+            "location": "street",
+            "time_of_day": "night",
+            "outdoor": true,
+            "source_link": "https://polyhaven.com/a/night_bridge"
+        }
+    ]
+}
